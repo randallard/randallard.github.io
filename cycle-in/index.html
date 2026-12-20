@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Security-Policy" content="default-src &#39;none&#39;; script-src &#39;self&#39;; style-src &#39;self&#39; &#39;unsafe-inline&#39;; img-src &#39;self&#39; blob: https:; connect-src &#39;self&#39; https:; base-uri &#39;none&#39;; form-action &#39;none&#39;">
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>cycle-in</title>
+    <!-- Story M6: the ground colour before any file has loaded, so opening never flashes white.
+         The same two colours as `--ground` in src/ui/style.css (src/ui/firstpaint.test.ts). -->
+    <meta name="color-scheme" content="dark light" />
+    <style>html{background:#14181d}@media (prefers-color-scheme:light){html{background:#eef0f2}}</style>
+    <script type="module" crossorigin src="/cycle-in/assets/index-iX7PZsLu.js"></script>
+    <link rel="stylesheet" crossorigin href="/cycle-in/assets/index-_48rT5wm.css">
+    <meta name="cycle-in-moved" content="https://rk-cycle-in.github.io/cycle-in/">
+  </head>
+  <body>
+    <div id="app"></div>
+  </body>
+</html>
